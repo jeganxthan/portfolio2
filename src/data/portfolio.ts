@@ -63,6 +63,14 @@ export const projects: Project[] = [
   },
   {
     num: '04',
+    title: 'Aether',
+    desc: 'A Rust-powered distro for Linux.',
+    tags: ['Rust', 'Linux', 'Wayland', 'GPUI'],
+    image: '/projects/aether.png',
+    href: 'https://jeganxthan.github.io/aether/docs/introduction',
+  },
+  {
+    num: '05',
     title: 'Anvil',
     desc: 'Anvil is a desktop AI assistant built with Rust and GPUI, designed to bring multiple AI providers into one clean, minimal application.',
     tags: ['Rust', 'GPUI', 'AI'],
